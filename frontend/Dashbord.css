@@ -1,0 +1,15 @@
+.sidebar {
+  width: 220px;          /* fixed sidebar width */
+  height: 100vh;         /* full height */
+  position: fixed;       /* stick to left */
+  top: 0;
+  left: 0;
+  overflow-y: auto;
+}
+
+.content {
+  margin-left: 220px;    /* push content after sidebar */
+  width: calc(100% - 220px);
+  min-height: 100vh;
+  background: #f8f9fa;   /* light background */
+}
